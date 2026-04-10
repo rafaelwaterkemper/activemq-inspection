@@ -21,7 +21,7 @@
     </build>
 
     <properties>
-        <activemq.version>5.10.1</activemq.version>
+        <activemq.version>5.19.4</activemq.version>
     </properties>
 
     <dependencies>
